@@ -1,1 +1,2 @@
 # Inventario-certo
+Período, utilização criado primeiramente para o celular, o teste pode ser feito no computador com "npx.cmd expo start -c" e instalando as depêndencias propostas que serão pedidas com "npm.cmd run verificar" e "npm run install"
